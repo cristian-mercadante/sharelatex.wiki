@@ -1,5 +1,3 @@
-# Dependencies
-
 ## Redis Server
 Check [Redis official site](https://redis.io/topics/quickstart) for further explanations.
 
