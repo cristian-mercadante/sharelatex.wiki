@@ -39,7 +39,6 @@ Check [TeXLive official site](https://www.tug.org/texlive/quickinstall.html) for
 ```
 wget http://mirror.ctan.org/systems/texlive/tlnet/install-tl-unx.tar.gz
 tar -xvf install-tl-unx.tar.gz
-
 ```
 
 - Install. The name of `install-tl-*` depends on the current day.
