@@ -1,8 +1,6 @@
-# ShareLaTeX installation guide
+# Dependencies
 
-## Dependencies
-
-### Redis Server
+## Redis Server
 Check [Redis official site](https://redis.io/topics/quickstart) for further explanations.
 
 - Download and install `redis-server`.
@@ -21,7 +19,7 @@ sudo apt-get install -y redis-server
 sudo vim /etc/redis/redis.conf
 ```
 
-### MongoDB
+## MongoDB
 Check [MongoDB official site](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/) for further explanations.
 
 - Download `mongodb-org`.
@@ -36,7 +34,7 @@ sudo apt-get update
 sudo apt-get install -y mongodb-org
 ```
 
-### TeXLive
+## TeXLive
 Check [TeXLive official site](https://www.tug.org/texlive/quickinstall.html) for further explanations.
 
 - Download.
