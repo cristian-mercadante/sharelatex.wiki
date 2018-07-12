@@ -42,11 +42,13 @@ tar -xvf install-tl-unx.tar.gz
 
 ```
 
-- Install. After you run `install-tl`, enter command `i`
+- Install.
 ```
 cd install-tl-*
 sudo ./install-tl
 ```
+
+- Enter command `i`. This will take a while.
 
 - Edit PATH.
 ```
