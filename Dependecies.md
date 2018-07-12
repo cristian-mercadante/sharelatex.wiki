@@ -48,3 +48,12 @@ cd install-tl-*
 sudo ./install-tl
 ```
 
+- Edit PATH.
+```
+export PATH=/usr/local/texlive/2014/bin/x86_64-linux:$PATH
+```
+
+- Install `latexmk`.
+```
+sudo apt-get install latexmk
+```
