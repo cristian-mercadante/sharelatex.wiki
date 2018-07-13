@@ -1,1 +1,2 @@
-Welcome to the sharelatex_ubuntu wiki!
+# ShareLaTeX installation guide
+* [Dependencies](https://github.com/cristian-mercadante/sharelatex_ubuntu/wiki/Dependecies)
