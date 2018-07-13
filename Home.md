@@ -1,2 +1,4 @@
 # ShareLaTeX installation guide
 * [Dependencies](https://github.com/cristian-mercadante/sharelatex_ubuntu/wiki/Dependecies)
+* [Docker](https://github.com/cristian-mercadante/sharelatex_ubuntu/wiki/Docker)
+* [Docker Compose](https://github.com/cristian-mercadante/sharelatex_ubuntu/wiki/Docker-Compose)
