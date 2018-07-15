@@ -1,4 +1,4 @@
-##Introductions
+## Introduction
 There steps can be easily skipped using Docker Compose procedure.
 
 ## Redis Server
