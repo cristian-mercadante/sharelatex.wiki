@@ -1,5 +1,8 @@
+##Introductions
+There steps can be easily skipped using Docker Compose procedure.
+
 ## Redis Server
-Check [Redis official site](https://redis.io/topics/quickstart) for further explanations.
+For further explanations visit [Redis official site](https://redis.io/topics/quickstart).
 
 - Download and install `redis-server`.
 ```
@@ -18,7 +21,7 @@ sudo vim /etc/redis/redis.conf
 ```
 
 ## MongoDB
-Check [MongoDB official site](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/) for further explanations.
+For further explanations visit [MongoDB official site](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/).
 
 - Download `mongodb-org`.
 ```
@@ -31,9 +34,15 @@ echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu xenial/mongod
 sudo apt-get update
 sudo apt-get install -y mongodb-org
 ```
+- Attention: during Docker installation, `curl` may not work properly. In this case you should uninstall and reinstall `libcurl4`. Then install `mongodb` in another way.
+```
+apt remove -y libcurl4
+apt install -y libcurl4 curl
+sudo apt-get install -y mongodb
+```
 
 ## TeXLive
-Check [TeXLive official site](https://www.tug.org/texlive/quickinstall.html) for further explanations.
+For further explanations visit [TeXLive official site](https://www.tug.org/texlive/quickinstall.html).
 
 - Download.
 ```
