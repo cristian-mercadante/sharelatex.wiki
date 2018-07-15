@@ -34,7 +34,7 @@ echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu xenial/mongod
 sudo apt-get update
 sudo apt-get install -y mongodb-org
 ```
-- Attention: during Docker installation, `curl` may not work properly. In this case you should uninstall and reinstall `libcurl4`. Then install `mongodb` in another way.
+- **Attention**: during Docker installation, `curl` may not work properly. In this case you should uninstall and reinstall `libcurl4`. Then install `mongodb` in another way.
 ```
 apt remove -y libcurl4
 apt install -y libcurl4 curl
