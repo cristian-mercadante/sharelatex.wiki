@@ -2,15 +2,15 @@
 After the execution of `sudo docker-compose up -d`, three containers will start up using [`docker-compose.yml`](https://github.com/cristian-mercadante/sharelatex/blob/master/docker-compose.yml) settings. Of course these containers are `mongo`,`redis` and `sharelatex`. Settings are passed to ShareLaTeX by environment variables.
 
 ## Setup
-`SHARELATEX_APP_NAME` is the name of the application, that will be displayed top left.
+`SHARELATEX_APP_NAME` is the name of the application, that will be displayed on the navigation bar in the browser.
 
 `SHARELATEX_SITE_URL` ???
 
-`SHARELATEX_NAV_TITLE` is the name of the application, that will be displayed on the navigation bar/tab in the browser.
+`SHARELATEX_NAV_TITLE` is the name of the application, that will be displayed top left.
 
-`SHARELATEX_HEADER_IMAGE` ???
+`SHARELATEX_HEADER_IMAGE` is the URL of an image that will be displayed top left. If set, it will overlap the title in `SHARELATEX_NAV_TITLE`.
 
-`SHARELATEX_ADMIN_EMAIL` ???
+`SHARELATEX_ADMIN_EMAIL` is the email of the administrator. It will be displayed when a new user is registering.
 
 `SHARELATEX_LEFT_FOOTER` is a JSON array in which you can add HTML text that will be displayed bottom left.
 
