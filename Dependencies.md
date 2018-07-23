@@ -1,5 +1,5 @@
 ## Introduction
-There steps can be easily skipped using Docker Compose procedure.
+There steps can be easily skipped using [Docker Compose](https://github.com/cristian-mercadante/sharelatex/wiki/Docker-Compose) procedure.
 
 ## Redis Server
 For further explanations visit [Redis official site](https://redis.io/topics/quickstart).
