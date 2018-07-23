@@ -4,7 +4,7 @@ After the execution of `sudo docker-compose up -d`, three containers will start 
 ## Setup
 `SHARELATEX_APP_NAME` is the name of the application, that will be displayed on the navigation bar in the browser.
 
-`SHARELATEX_SITE_URL` ???
+`SHARELATEX_SITE_URL` is the URL of the local installation.
 
 `SHARELATEX_NAV_TITLE` is the name of the application, that will be displayed top left.
 
