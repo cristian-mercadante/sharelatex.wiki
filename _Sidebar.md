@@ -4,3 +4,4 @@
 * [Docker](https://github.com/cristian-mercadante/sharelatex/wiki/Docker)
 * [Docker Compose](https://github.com/cristian-mercadante/sharelatex/wiki/Docker-Compose)
 * [ShareLaTeX](https://github.com/cristian-mercadante/sharelatex/wiki/ShareLaTeX)
+* [SMTP](https://github.com/cristian-mercadante/sharelatex/wiki/SMTP)
