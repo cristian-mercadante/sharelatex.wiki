@@ -16,28 +16,6 @@ After the execution of `sudo docker-compose up -d`, three containers will start 
 
 `SHARELATEX_RIGHT_FOOTER` is a JSON array in which you can add HTML text that will be displayed bottom right.
 
-`SHARELATEX_EMAIL_FROM_ADDRESS` ???
-
-`SHARELATEX_EMAIL_AwS_SES_ACCESS_KEY_ID` ???
-
-`SHARELATEX_EMAIL_AwS_SES_SECRET_KEY` ???
-
-`SHARELATEX_EMAIL_SMTP_HOST` ???
-
-`SHARELATEX_EMAIL_SMTP_PORT` ???
-
-`SHARELATEX_EMAIL_SMTP_SECURE` ???
-
-`SHARELATEX_EMAIL_SMTP_USER` ???
-
-`SHARELATEX_EMAIL_SMTP_PASS` ???
-
-`SHARELATEX_EMAIL_SMTP_TLS_REJECT_UNAUTH` ???
-
-`SHARELATEX_EMAIL_SMTP_INGORE_TLS` ???
-
-`SHARELATEX_CUSTOM_EMAIL_FOOTER` ???
-
 ### Language
 `SHARELATEX_SITE_LANGUAGE` can be set with:
 * `en` = english (default)
