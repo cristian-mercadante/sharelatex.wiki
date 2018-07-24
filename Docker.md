@@ -1,28 +1,27 @@
 ## Introduction
-For further explanations visit [Docker documentation](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce)
+Per ulteriori informazioni visitare la documentazione ufficale di [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce).
 
-## Download and setup
-Update the apt package index
+## Download e setup
+Aggiornare l'indice di `apt-get`.
 ```
 sudo apt-get update
 ```
 
-Install packages to allow apt to use a repository over HTTPS
+Installare i pacchetti per permettere ad `apt-get` di utilizzare un repository su HTTPS.
 ```
 sudo apt-get install -y apt-transport-https ca-certificates curl software-properties-common
 ```
 
-Add Docker's official GPG key
+Aggiungere la chiave GPG ufficiale di Docker.
 ```
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 ```
 
-Verify that you now have the key with the fingerprint `9DC8 5822 9FC7 DD38 854A E2D8 8D81 803C 0EBF CD88`
-by searching for the last 8 characters of the fingerprint
+Verificare di possedere la chiave con il fingerprint `9DC8 5822 9FC7 DD38 854A E2D8 8D81 803C 0EBF CD88` cercando gli ultimi 8 caratteri della fingerprint.
 ```
 sudo apt-key fingerprint 0EBFCD88
 ```
-Output should be:
+Output dovrebbe essere:
 ```
 pub   4096R/0EBFCD88 2017-02-22
 Key fingerprint = 9DC8 5822 9FC7 DD38 854A  E2D8 8D81 803C 0EBF CD88
@@ -30,7 +29,7 @@ uid                  Docker Release (CE deb) <docker@docker.com>
 sub   4096R/F273FCD8 2017-02-22
 ```
 
-Set up the stable repository
+Impostare il repository stabile.
 ```
 sudo add-apt-repository \
 "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
@@ -38,13 +37,13 @@ $(lsb_release -cs) \
 stable"
 ```
 
-## Installation
-Install the latest version of Docker CE
+## Installazione
+Installare l'ultima versione di Docker CE.
 ```
 sudo apt-get install -y docker-ce
 ```
 
-Verify that Docker CE is installed correctly by running the _hello-world_ image
+Verificare che Docker CE sia installato correttamente avviando l'immagine `hello-world`.
 ```
 sudo docker run hello-world
 ```
