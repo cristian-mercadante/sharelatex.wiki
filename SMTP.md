@@ -1,23 +1,21 @@
-## Introduction
-The administrator can add normal users to the website by adding their email in the "Manage Users" page. The platform generates a link to set the password. This link should be delivered somehow to the new user. If the email service is configured, then this phase will be automatic.
+## Introduzione
+L'amministratore può registrare utenti normali all'applicazione aggiungendo la loro email nella pagine "Manage Users". La piattaforma genera un link per impostare la password del nuovo account. Questo link deve essere in qualche modo consegnato al nuovo utente. Se il servizio email è configurato, allora questa fase sarà automatica. I parametri sono passati mediante variabili d'ambiente.
 
 ## Setup
-Like always, parameters are passed by environment variables.
+`SHARELATEX_EMAIL_FROM_ADDRESS` è il "from" address.
 
-`SHARELATEX_EMAIL_FROM_ADDRESS` is the From Address.
+`SHARELATEX_EMAIL_SMTP_HOST` è l'hostname SMTP.
 
-`SHARELATEX_EMAIL_SMTP_HOST` is the SMTP hostname.
+`SHARELATEX_EMAIL_SMTP_PORT` è la porta SMTP da utilizzare.
 
-`SHARELATEX_EMAIL_SMTP_PORT` is the SMTP port to use.
+`SHARELATEX_EMAIL_SMTP_SECURE` è un valore booleano. Se vero, si utilizza SMTP secure.
 
-`SHARELATEX_EMAIL_SMTP_SECURE` is a boolean value. If true, SMTP secure should be used.
+`SHARELATEX_EMAIL_SMTP_USER` è il nome dell'utente da autenticare.
 
-`SHARELATEX_EMAIL_SMTP_USER` is the name of the user to authenticate.
+`SHARELATEX_EMAIL_SMTP_PASS` è la password dell'utente da autenticare.
 
-`SHARELATEX_EMAIL_SMTP_PASS` is the password of the user.
+`SHARELATEX_EMAIL_SMTP_TLS_REJECT_UNAUTH` è un valore booleano. Se vero, saranno rifiutate connessioni tls non autorizzate.
 
-`SHARELATEX_EMAIL_SMTP_TLS_REJECT_UNAUTH` is a boolean value. If true, unauthorized tls connections will be refused.
+`SHARELATEX_EMAIL_SMTP_INGORE_TLS` è un valore booleano. Se vero, spegne il supporto STARTTLS.
 
-`SHARELATEX_EMAIL_SMTP_INGORE_TLS` is a boolean value. If true, turns off STARTTLS support.
-
-`SHARELATEX_CUSTOM_EMAIL_FOOTER` is a HTML string to set a custom footer of the emails.
+`SHARELATEX_CUSTOM_EMAIL_FOOTER` è una stringa HTML con cui si può personalizzare il footer delle email.
