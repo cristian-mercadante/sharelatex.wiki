@@ -1,3 +1,4 @@
+# Questa guida è stata scartata
 ## Introduzione
 Queste fasi possono essere saltate utilizzando il tool [Docker Compose](https://github.com/cristian-mercadante/sharelatex/wiki/Docker-Compose).
 
