@@ -18,8 +18,16 @@ Docker mette a disposizione un archivio pubblico che contiene un gran numero di 
 ### Docker Compose
 Docker Compose è un tool per creare e gestire applicazioni multi-container. ShareLaTeX risulta essere una di queste in quanto necessita di MongoDB e di Redis. Tutti i container sono definiti in un unico file chiamato `docker-compose.yml`, che definisce i parametri di avvio dei singolo container e i link fra questi. Docker Compose avvierà tutti i container citati con un singolo comando: `docker compose up -d`
 
-Per l'installazione di Docker Compose si segua la [guida dedicata](https://github.com/cristian-mercadante/sharelatex/wiki/Docker-Compose). In questo repository è possibile torvare il template di [`docker-compose.yml`](https://github.com/cristian-mercadante/sharelatex/blob/master/docker-compose.yml).
+Per l'installazione di Docker Compose si segua la [guida dedicata](https://github.com/cristian-mercadante/sharelatex/wiki/Docker-Compose). In questo repository è possibile torvare il template di [`docker-compose.yml`](https://github.com/cristian-mercadante/sharelatex/blob/master/docker-compose.yml.original).
 
 ### ShareLaTeX
 L'instanza locale di ShareLaTeX sarà disponibile dal browser in `localhost:80`. Innanzitutto è necessario creare l'utente amministratore. È possibile far ciò recandosi in `localhost/launchpad`. L'amministratore, oltre a poter svolgere il ruolo di utente normale, godi di privilegi che riguardano la creazione di nuovi account utente e la gestione dell'applicazione.
+
 `docker-compose.yml` dovrà poi essere modificato per impostare le variabili d'ambiente, come spiegato nella [guida dedicata](https://github.com/cristian-mercadante/sharelatex/wiki/ShareLaTeX).
+
+Inoltre risulterà essenziale configurare il servizio mail per poter permettere ai nuovi utenti registrati di impostare la password di accesso all'account. Per fare ciò si segua la [guida dedicata](https://github.com/cristian-mercadante/sharelatex/wiki/SMTP).
+
+### TexLive
+L'applicazione funzionerebbe perfettamente, se non per l'assenza di tutti i pacchetti espansivi di LaTeX. Infatti il container, al fine di risparmiare spazio, contiene solo un'installazione parziale di TexLive.
+
+Per l'installazione completa si segua la [guida dedicata](https://github.com/cristian-mercadante/sharelatex/wiki/TexLive).
