@@ -27,7 +27,7 @@ L'instanza locale di ShareLaTeX sarà disponibile dal browser in `localhost:80`.
 
 Inoltre risulterà essenziale configurare il servizio mail per poter permettere ai nuovi utenti registrati di impostare la password di accesso all'account. Per fare ciò si segua la [guida dedicata](https://github.com/cristian-mercadante/sharelatex/wiki/SMTP).
 
-### TexLive
+### TeX Live
 L'applicazione funzionerebbe perfettamente, se non per l'assenza di tutti i pacchetti espansivi di LaTeX. Infatti il container, al fine di risparmiare spazio, contiene solo un'installazione parziale di TexLive.
 
-Per l'installazione completa si segua la [guida dedicata](https://github.com/cristian-mercadante/sharelatex/wiki/TexLive).
+Per l'installazione completa si segua la [guida dedicata](https://github.com/cristian-mercadante/sharelatex/wiki/TeX-Live).
