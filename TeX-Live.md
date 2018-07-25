@@ -1,5 +1,5 @@
 ## Introduzione
-L'installazione completa dei pacchetti di TeX Live è essenziale per poterli utilizzare all'interno dei propri documenti. La totalità dei pacchetti occupa molta memoria sul disco (circa 5 Gb), pertanto l'immagine di ShareLaTeX in Docker presenta solo un'installazione parziale dei pacchetti. La procedura di installazione richiederà inoltre molto tempo (circa 2 ore).
+L'installazione completa dei pacchetti di TeX Live è essenziale per poterli utilizzare all'interno dei propri documenti. La totalità dei pacchetti occupa molta memoria sul disco (circa 7 Gb), pertanto l'immagine di ShareLaTeX in Docker presenta solo un'installazione parziale dei pacchetti. La procedura di installazione richiederà inoltre molto tempo (circa 2 ore).
 
 La procedura risulta però ostacolata da un conflitto fra l'ultima versione disponibile di TeX Live (2018) e quella installata sul container alla versione v1.2.2 (2017). Per risolvere il problema sarà necessario aggiungere qualche step, come suggerito dal [sito ufficiale di TeX Live](https://www.tug.org/texlive/upgrade.html).
 
