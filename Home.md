@@ -12,7 +12,14 @@ ShareLaTeX è open-source e può essere installato localmente sul prioprio dispo
 
 Per l'installazione di Docker si segua la [guida dedicata](https://github.com/cristian-mercadante/sharelatex/wiki/Docker).
 
-## Immagine Docker di ShareLaTeX
-Docker mette a disposizione un archivio pubblico che contiene un gran numero di immagini disponibili per l'utilizzo. Alcune sono ufficiali come Ubuntu, Tomcat, Node e tante [altre](https://hub.docker.com/explore/). Altri repository sono pubblici. Fra questi troviamo [ShareLaTeX](https://hub.docker.com/r/sharelatex/sharelatex/). Questo a sua volta richiede l'installazione si altri due container, ovvero [MongoDB](https://hub.docker.com/_/mongo/) e [Redis](https://hub.docker.com/_/redis/).
+### Immagine Docker di ShareLaTeX
+Docker mette a disposizione un archivio pubblico che contiene un gran numero di immagini disponibili per l'utilizzo. Alcune sono ufficiali come Ubuntu, Tomcat, Node e tante [altre](https://hub.docker.com/explore/). Altri repository sono pubblici. Fra questi troviamo [ShareLaTeX](https://hub.docker.com/r/sharelatex/sharelatex/). Questo a sua volta richiede l'installazione di altri due container, ovvero [MongoDB](https://hub.docker.com/_/mongo/) e [Redis](https://hub.docker.com/_/redis/).
 
-## Docker Compose
+### Docker Compose
+Docker Compose è un tool per creare e gestire applicazioni multi-container. ShareLaTeX risulta essere una di queste in quanto necessita di MongoDB e di Redis. Tutti i container sono definiti in un unico file chiamato `docker-compose.yml`, che definisce i parametri di avvio dei singolo container e i link fra questi. Docker Compose avvierà tutti i container citati con un singolo comando: `docker compose up -d`
+
+Per l'installazione di Docker Compose si segua la [guida dedicata](https://github.com/cristian-mercadante/sharelatex/wiki/Docker-Compose). In questo repository è possibile torvare il template di [`docker-compose.yml`](https://github.com/cristian-mercadante/sharelatex/blob/master/docker-compose.yml).
+
+### ShareLaTeX
+L'instanza locale di ShareLaTeX sarà disponibile dal browser in `localhost:80`. Innanzitutto è necessario creare l'utente amministratore. È possibile far ciò recandosi in `localhost/launchpad`. L'amministratore, oltre a poter svolgere il ruolo di utente normale, godi di privilegi che riguardano la creazione di nuovi account utente e la gestione dell'applicazione.
+`docker-compose.yml` dovrà poi essere modificato per impostare le variabili d'ambiente, come spiegato nella [guida dedicata](https://github.com/cristian-mercadante/sharelatex/wiki/ShareLaTeX).
