@@ -1,6 +1,18 @@
 # Guida d'installazione locale di ShareLaTeX
-* [Dipendenze](https://github.com/cristian-mercadante/sharelatex/wiki/Dipendenze)
-* [Docker](https://github.com/cristian-mercadante/sharelatex/wiki/Docker)
-* [Docker Compose](https://github.com/cristian-mercadante/sharelatex/wiki/Docker-Compose)
-* [ShareLaTeX](https://github.com/cristian-mercadante/sharelatex/wiki/ShareLaTeX)
-* [SMTP](https://github.com/cristian-mercadante/sharelatex/wiki/SMTP)
+
+## Introduzione
+ShareLaTeX è un editor LaTeX online, real-time, open-source e collaborativo. I suoi punti di forza sono:
+* **Collaborazione**: ShareLaTeX fa sì che tu sia sempre aggiornato con i tuoi collaboratori e con ciò che fanno. Esiste una sola versione principale di ogni documento a cui ognuno ha accesso. È impossibile fare modifiche conflittuali, e non dovrai aspettare che i tuoi colleghi ti inviino le ultime bozze prima che tu possa continuare a lavorare. Non c'è problema se più persone vogliono lavorare su uno stesso documento in uno stesso momento. Puoi vedere dove i tuoi colleghi stanno scrivendo direttamente nell'editor, e le loro modifiche vengono mostrate immediatamente sul tuo schermo.
+* **Storico dei documenti**: ShareLaTeX include la cronologia di tutte le tue modifiche così che tu possa esattamente vedere chi ha modificato cosa, e quando. Questo rende estremamente facile mantenersi aggiornati con tutti i progressi fatti dai tuoi collaboratori e permette di revisionare gli ultimi lavori. Sia in collaborazione che in proprio, si possono fare errori. Ritornare a versioni precedenti è semplice e rimuove il rischio di perdere lavoro o rimpiangere una modifica.
+* **Facilità d'uso**: Non c'è niente di complicato o difficile da installare, e puoi iniziare a usare LaTeX da subito, anche se non l'hai mai visto prima. ShareLaTeX è un ambiente LaTeX completo e pronto che viene eseguito sui nostri server. Con ShareLaTeX hai le stesse impostazioni LaTeX dovunque tu sia. Lavorando con i tuoi colleghi e studenti su ShareLaTeX, sai che non avrai nessuna inconsistenza fra versioni o conflitti fra pacchetti. Supportiamo quasi tutte le funzionalità di LaTeX, inclusa l'aggiunta di immagini, bibliografie, equazioni e molto altro.
+
+## Intallazione locale
+### Docker
+ShareLaTeX è open-source e può essere installato localmente sul prioprio dispositivo grazie alla piattaforma Docker. Docker è una piattaforma per sviluppare, spedire e avviare applicazioni usando la tecnologia dei container. La containerization utilizza il kernel del sistema operativo host per eseguire molteplici file system root, chiamati appunto container. Ciascuno di questi possiede i propri processi, memoria, device e stack di rete. Pertanto i container risultano più leggeri rispetto a macchine virtuali perché non necessitano dell'installazione di un sistema operativo guest. Inoltre richiedono meno CPU, RAM e spazio d'archiviazione. Infine sono maggiormente portabili, in quanto le applicazioni installate funzionano in un ambiente controllato e preparato ad hoc, anziché richiedere hardware e software specifici.
+
+Per l'installazione di Docker si segua la [guida dedicata](https://github.com/cristian-mercadante/sharelatex/wiki/Docker).
+
+## Immagine Docker di ShareLaTeX
+Docker mette a disposizione un archivio pubblico che contiene un gran numero di immagini disponibili per l'utilizzo. Alcune sono ufficiali come Ubuntu, Tomcat, Node e tante [altre](https://hub.docker.com/explore/). Altri repository sono pubblici. Fra questi troviamo [ShareLaTeX](https://hub.docker.com/r/sharelatex/sharelatex/). Questo a sua volta richiede l'installazione si altri due container, ovvero [MongoDB](https://hub.docker.com/_/mongo/) e [Redis](https://hub.docker.com/_/redis/).
+
+## Docker Compose
