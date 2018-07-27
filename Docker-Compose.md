@@ -23,7 +23,7 @@ Creare una directory dal nome `sharelatex` e inserire [`docker-compose.yml`](htt
 ```
 mkdir sharelatex
 cd sharelatex
-vim docker-compose.yml
+wget https://raw.githubusercontent.com/cristian-mercadante/sharelatex/master/docker-compose.yml
 ```
 
 Infine avviare i container di MongoDB, Redis e ShareLaTeX usando le impostazioni in [`docker-compose.yml`](https://github.com/cristian-mercadante/sharelatex/blob/master/docker-compose.yml).
