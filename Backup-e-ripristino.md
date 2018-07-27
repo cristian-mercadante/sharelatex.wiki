@@ -8,7 +8,9 @@ Il template di [`docker-compose.yml`](https://github.com/cristian-mercadante/sha
 
 ## Backup dei container
 ### MongoDB
-MongoDB possiede due tool chiamati **`mongodump`** e **`mongorestore`** che useremo per esportare il dataset in un formato sicuro per il backup. Per prima cosa bisogna eseguire `mongodump`:
+MongoDB possiede due tool chiamati **`mongodump`** e **`mongorestore`** che useremo per esportare il dataset in un formato sicuro per il backup. Per ulteriori informazioni visitare la documentazione ufficiale di [MongoDB](https://docs.mongodb.com/manual/tutorial/backup-and-restore-tools/#back-up-and-restore-with-mongodb-tools).
+
+Per prima cosa bisogna eseguire `mongodump`:
 ```bash
 sudo docker exec mongo mongodump
 ```
@@ -40,12 +42,27 @@ I dati relativi a ShareLaTeX sono salvati all'interno del container in `/var/lib
 
 ## Sincronizzazione dei dati
 ### rsync
-`rsync` è un software per Unix che sincronizza file e cartelle da una posizione all'altra minimizzando il trasferimento di dati. Un'utile tutorial è disponibile al seguente [link](https://www.youtube.com/watch?v=qE77MbDnljA).
+`rsync` è un software per Unix che sincronizza file e cartelle da una posizione all'altra minimizzando il trasferimento di dati, in quanto copia solo i file differenti. Un'utile tutorial è disponibile al seguente [link](https://www.youtube.com/watch?v=qE77MbDnljA). Per ulteriori informazioni si visiti la documentazione ufficiale di [rsync](https://download.samba.org/pub/rsync/rsync.html).
 
+Innanzitutto si installa il software:
+```bash
+sudo apt-get update
+sudo apt-get install rsync
+```
+
+##### Note:
+* L'opzione `-r` sincronizzerà tutto l'albero delle directory a partire dalla radice specificata. È importante inserire `/` dopo la radice, altrimenti sincronizzerà la radice e non i suoi elementi.
+```bash
+# ad esempio
+rsync -r Original/ Backup/
+# e non
+rsync -r Original Backup
+```
+
+* L'opzione `-a` oltre ad avere le funzionalità del `-r`, preserva link, permessi, tempi di modifica, gruppi, possessori eccetera.
+
+* L'opzione `-v` aumenta la verbosità dell'output.
+
+* L'opzione `-n` permette di visualizzare le modifiche senza apportarle. È utile per evitare modifiche indesiderate.
 
 ### crontab
-
-
-## Procedura di aggiornamento e ripristino
-
-...fine
