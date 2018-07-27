@@ -33,4 +33,4 @@ L'applicazione funzionerebbe perfettamente, se non per l'assenza di tutti i pacc
 Per l'installazione completa si segua la [guida dedicata](https://github.com/cristian-mercadante/sharelatex/wiki/TeX-Live).
 
 ## Backup e ripristino
-[TODO]
+Per la procedura completa si segua la [guida dedicata](https://github.com/cristian-mercadante/sharelatex/wiki/Backup-e-ripristino).
