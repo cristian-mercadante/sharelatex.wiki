@@ -52,7 +52,7 @@ sudo apt-get install rsync
 
 Successivamente... [_**TODO**_]
 
-##### Note:
+#### Note:
 * L'opzione `-r` sincronizzerà tutto l'albero delle directory a partire dalla radice specificata. È importante inserire `/` dopo la radice, altrimenti sincronizzerà la radice e non i suoi elementi.
 ```bash
 # ad esempio
