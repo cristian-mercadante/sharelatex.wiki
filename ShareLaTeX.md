@@ -37,7 +37,7 @@ Dopo aver eseguito `sudo docker-compose up -d`, tre container si saranno avviari
 
 ### Multi-lingua
 `SHARELATEX_LANG_DOMAIN_MAPPING` può essere impostata per utilizzare più lingue per container. Utilizzare una stringa JSON, ad esempio:
-```
+```yml
 SHARELATEX_LANG_DOMAIN_MAPPING: '
     {
       "www": {
