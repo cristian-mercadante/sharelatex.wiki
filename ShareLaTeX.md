@@ -62,7 +62,7 @@ SHARELATEX_LANG_DOMAIN_MAPPING: '
       },
       "es": {
         "lngCode": "es",
-        "url": "http:\/\/es.mysite.com",
+        "url": "http:\/\/es.mysite.com"
       }
     }'
 ```
