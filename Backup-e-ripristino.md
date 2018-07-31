@@ -67,7 +67,8 @@ rsync -r Original Backup
 
 * L'opzione `-n` permette di visualizzare le modifiche senza apportarle. È utile per evitare modifiche indesiderate.
 
-* L'opzione `--delete` permette di eliminare dalla directory destinazione tutti i file che non sono presenti nella directory sorgente. **Attenzione**: se si perdono dati nella directory sorgente e si esegue `rsync` con opzione `--delete`, questi saranno persi anche a destinazione.
+* L'opzione `--delete` permette di eliminare dalla directory destinazione tutti i file che non sono presenti nella directory sorgente.
+> **Attenzione**: se si perdono dati nella directory sorgente e si esegue `rsync` con opzione `--delete`, questi saranno persi anche a destinazione.
 
 * Per il trasferimento in rete sono utili le opzioni `-z` per la compressione dei dati durante il trasferimento, e `-P` per mostrare il progresso di invio. È necessario indicere il nome di una macchina a cui accedere via SSH.
 ```bash
