@@ -3,7 +3,7 @@ L'installazione completa dei pacchetti di TeX Live è essenziale per poterli uti
 
 La procedura risulta però ostacolata da un conflitto fra l'ultima versione disponibile di TeX Live (2018) e quella installata sul container alla versione v1.2.2 (2017). Per risolvere il problema sarà necessario aggiungere qualche step, come suggerito dal [sito ufficiale di TeX Live](https://www.tug.org/texlive/upgrade.html).
 
-**Attenzione**: il ripristino/ricreazione del container _eliminerà tutte le modifiche apportate_. Il che vuol dire che se dopo l'installazione completa di TeX Live il container venisse riavviato, ad esempio a seguito di modifiche `docker-compose.yml` e loro applicazione con `sudo docker-compose up -d`, si dovrebbe ripetere tutta la procedura di installazione di TeX Live.
+> **Attenzione**: il ripristino/ricreazione del container _eliminerà tutte le modifiche apportate_. Il che vuol dire che se dopo l'installazione completa di TeX Live il container venisse riavviato, ad esempio a seguito di modifiche `docker-compose.yml` e loro applicazione con `sudo docker-compose up -d`, si dovrebbe ripetere tutta la procedura di installazione di TeX Live.
 
 ## Setup
 Seguiremo ora la guida del [sito ufficiale di TeX Live](https://www.tug.org/texlive/upgrade.html) per alcuni punti.
