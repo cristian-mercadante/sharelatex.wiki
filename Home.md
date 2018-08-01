@@ -32,5 +32,7 @@ L'applicazione funzionerebbe perfettamente, se non per l'assenza di tutti i pacc
 
 Per l'installazione completa si segua la [guida dedicata](https://github.com/cristian-mercadante/sharelatex/wiki/TeX-Live).
 
-## Backup e ripristino
-Per la procedura completa si segua la [guida dedicata](https://github.com/cristian-mercadante/sharelatex/wiki/Backup-e-ripristino).
+## Aggiornamento, backup e ripristino
+I container possono essere aggiornati con immagini nuove fornite dai proprietari mediante Docker Hub. È importante eseguire gli aggiornamenti in modo sicuro per evitare di perdere dati.
+
+Per la procedura completa si segua la [guida dedicata](https://github.com/cristian-mercadante/sharelatex/wiki/Backup-e-ripristino). Per ulteriori informazioni sui comandi utilizzati, si osservi la [guida](https://github.com/cristian-mercadante/sharelatex/wiki/Backup-e-ripristino).
