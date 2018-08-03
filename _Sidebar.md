@@ -7,3 +7,7 @@
 * [TeX Live](https://github.com/cristian-mercadante/sharelatex/wiki/TeX-Live)
 * [Backup e ripristino](https://github.com/cristian-mercadante/sharelatex/wiki/Backup-e-ripristino)
 * [Aggiornamento](https://github.com/cristian-mercadante/sharelatex/wiki/Aggiornamento)
+
+
+***
+[Appunti](https://github.com/cristian-mercadante/sharelatex/wiki/Appunti)
