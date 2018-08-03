@@ -58,7 +58,7 @@ services:
         container_name: sharelatex
 ```
 
-## Ripristino
+## Ripristino con `mongorestore`
 Dopo aver eseguito:
 ```bash
 sudo docker-compose up -d
