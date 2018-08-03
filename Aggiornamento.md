@@ -1,5 +1,5 @@
 ## Introduzione
-I container su Docker Hub potrebbero essere aggiornati dai rispettivi creatori. Per aggiornare l'installazione locale è necessario seguire alcuni step. Questi sono presenti nello script [`backup-update.sh`](https://github.com/cristian-mercadante/sharelatex/blob/master/backup-update.sh), ad eccezione dello step [Lougout degli utenti](#head2).
+I container su Docker Hub potrebbero essere aggiornati dai rispettivi creatori. Per aggiornare l'installazione locale è necessario seguire alcuni step. Questi sono presenti nello script [`update.sh`](https://github.com/cristian-mercadante/sharelatex/blob/master/update.sh), ad eccezione dello step "lougout degli utenti".
 
 ## Logout degli utenti
 È opportuno impedire agli utenti di utilizzare l'applicazione durante la fase di aggiornamento. Per far ciò l'amministratore deve fare login e accedere al pannello di gestione del sito `/admin`.
