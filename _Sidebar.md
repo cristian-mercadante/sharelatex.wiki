@@ -9,6 +9,6 @@
 * [Aggiornamento](https://github.com/cristian-mercadante/sharelatex/wiki/Aggiornamento)
 
 ***
-[Tesi](https://github.com/cristian-mercadante/sharelatex/wiki/Tesi-Sommario)
+[**Tesi**](https://github.com/cristian-mercadante/sharelatex/wiki/Tesi-Sommario)
 ***
 [Appunti](https://github.com/cristian-mercadante/sharelatex/wiki/Appunti)
