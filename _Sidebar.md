@@ -8,6 +8,7 @@
 * [Backup e ripristino](https://github.com/cristian-mercadante/sharelatex/wiki/Backup-e-ripristino)
 * [Aggiornamento](https://github.com/cristian-mercadante/sharelatex/wiki/Aggiornamento)
 
-
+***
+[Tesi](https://github.com/cristian-mercadante/sharelatex/wiki/Tesi-Sommario)
 ***
 [Appunti](https://github.com/cristian-mercadante/sharelatex/wiki/Appunti)
