@@ -50,7 +50,7 @@ ricreazione dell’immagine a fronte di modifiche comporterà la sola
 sostituzione dei layer modificati. L’operazione risulta quindi assai
 conveniente, leggera e veloce.
 
-## Container
+### Container
 
 Un container è un’istanza eseguibile di un’immagine. Ogni container
 possiede i propri processi, la propria memoria, i propri dispositivi e
@@ -72,7 +72,7 @@ riavvio di un container, Docker carica i dati salvati sull’host
 all’interno della directory specificata, ripristinando il suo stato
 prima dello spegnimento.
 
-## Docker Engine
+### Docker Engine
 
 Docker Engine è un’applicazione con architettura di tipo client-server.
 È costituita da tre componenti:
@@ -108,7 +108,7 @@ Engine](immagini/architecture.png)
 
 <span id="fig:docker_engine" label="fig:docker_engine">\[fig:docker\_engine\]</span>
 
-## Docker Hub
+### Docker Hub
 
 Docker Hub è un servizio che consente di collegarsi a repository di
 immagini, permettendo agli utenti di caricare e scaricare liberamente
@@ -119,7 +119,7 @@ repository ufficiali, pubblici e certificati dai fornitori. Fra questi
 si citano NGINX, Redis, MongoDB, Ubuntu, PostgreSQL, Node.js, MySQL,
 Tomcat e molti altri.
 
-## Docker Compose
+### Docker Compose
 
 Docker Compose è uno strumento per definire ed avviare servizi
 multi-container mediante un file YAML chiamato `docker-compose.yml`. In
@@ -150,7 +150,7 @@ container che verrà creato, le dipendenze, la priorità del container
 sugli altri, il numero di porta, i collegamenti con altri container e,
 infine, i volumi da montare sull’host per la persistenza dei dati.
 
-# Tecnologia sottostante
+## Tecnologia sottostante
 
 Docker è scritto in linguaggio GO ed utilizza diverse funzionalità del
 kernel Linux per eseguire container in ambienti controllati, in modo
@@ -158,7 +158,7 @@ leggero e veloce. Tali funzionalità sono raccolte all’interno della
 libreria *libcontainer*, che permette a Docker Engine di gestire il
 ciclo di vita dei container.
 
-## Namespace
+### Namespace
 
 Docker Engine utilizza la tecnologia dei *namespace* per creare un
 gruppo di namespace all’avvio di ogni container. In tal modo ad ogni
@@ -179,7 +179,7 @@ utilizzati in Docker sono:
 
   - UTS: per dare a ogni container un hostname.
 
-## Cgroup
+### Cgroup
 
 Docker Engine utilizza un’altra tecnologia chiamata *cgroup*, ovvero
 control group, per limitare la quantità di risorse utilizzate da un
@@ -190,7 +190,7 @@ pensi alla memoria), definire priorità, misurare le risorse utilizzate e
 controllare processi qualora superino i limiti imposti, congelandoli e
 riavviandoli quando possibile.
 
-## Union filesystem
+### Union filesystem
 
 Union filesystem, anche detto UnionFS, è una tecnologia che consente la
 sovrapposizione di filesystem separati, ovvero l’aggregazione di file e
@@ -207,7 +207,7 @@ spiega anche come sia possibile, una volta scritto sul filesystem di un
 container, avviare un secondo container dalla stessa immagine senza
 conservare le modifiche apportate al primo.
 
-## Funzionamento su Windows e MacOS
+### Funzionamento su Windows e MacOS
 
 Le tecnologie precedentemente elencate sono proprie del kernel Linux. Le
 versioni di Docker per Windows e MacOS necessitano di un livello
@@ -216,7 +216,7 @@ virtuale Linux leggera tramite Hyper-V, mentre MacOS utilizza HyperKit
 per lo stesso fine. Tutti i container avviati condivideranno la stessa
 macchina virtuale su Hyper-V per Windows o su HyperKit per MacOS.
 
-# Vantaggi rispetto alla virtualizzazione
+## Vantaggi rispetto alla virtualizzazione
 
 Avviare un servizio in uno o più container piuttosto che all’interno di
 una o più macchine virtuali risulta conveniente sia in termini di
