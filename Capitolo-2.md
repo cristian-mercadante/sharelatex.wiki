@@ -75,13 +75,13 @@ ShareLaTeX](immagini/editor.PNG)
 
 <span id="fig:sharelatex_editor" label="fig:sharelatex_editor">\[fig:sharelatex\_editor\]</span>
 
-# Database
+## Database
 
 ShareLaTeX necessita di due DBMS per funzionare: MongoDB e Redis. In
 seguito si presentano tali servizi, mettendo in luce i loro punti di
 forza.
 
-## MongoDB
+### MongoDB
 
 MongoDB  è un DBMS non relazionale, anche detto NoSQL. È un progetto
 open source con licenza GNU AGPL v3.0. Anziché essere basato su tabelle
@@ -104,7 +104,7 @@ accessi veloci.
 
 ShareLaTeX utilizza MongoDB come database principale.
 
-## Redis
+### Redis
 
 Redis  è un DBMS non relazionale, anche detto NoSQL. È un progetto open
 source con licenza BSD 3-Clause. Redis è un archivio di strutture dati,
@@ -118,7 +118,7 @@ persistenza dei dati e un’alta disponibilità grazie a repliche e backup.
 
 ShareLaTeX utilizza Redis principalmente come meccanismo di caching.
 
-# Sviluppo e distribuzione
+## Sviluppo e distribuzione
 
 ShareLaTeX è un’azienda fondata da Henry Oswald e James Allen. Il
 software ha licenza GNU AGPL v3.0 e il codice sorgente è liberamente
@@ -136,7 +136,7 @@ riferimento principale per lo svolgimento di questo progetto. Gli
 sviluppatori hanno inoltre fornito un’immagine aggiornata e funzionante
 del sistema per la piattaforma Docker .
 
-# Overleaf v2
+## Overleaf v2
 
 Il 20 luglio 2017 ShareLaTeX annuncia la fusione con Overleaf, un altro
 software per l’editing collaborativo di progetti LaTeX. Dall’unione
