@@ -27,10 +27,8 @@ ShareLaTeX offre un’interfaccia utente semplice e immediata. Ogni utente
 iscritto possiede la sua homepage con i progetti creati, dalla quale può
 decidere se aprire un progetto esistente o crearne uno nuovo.
 
-![Homepage di
-ShareLaTeX](immagini/homepage.PNG)
-
-<span id="fig:sharelatex_homepage" label="fig:sharelatex_homepage">\[fig:sharelatex\_homepage\]</span>
+![Homepage di ShareLaTeX](https://raw.githubusercontent.com/cristian-mercadante/sharelatex-tesi/master/immagini/homepage.PNG)
+*Homepage di ShareLaTeX*
 
 L’interfaccia dell’editor è divisa in tre parti:
 
@@ -70,10 +68,8 @@ possibile:
 
   - Mostrare/modificare le scorciatoie da tastiera dell’editor.
 
-![Interfaccia dell’editor di
-ShareLaTeX](immagini/editor.PNG)
-
-<span id="fig:sharelatex_editor" label="fig:sharelatex_editor">\[fig:sharelatex\_editor\]</span>
+![Interfaccia dell’editor di ShareLaTeX](https://raw.githubusercontent.com/cristian-mercadante/sharelatex-tesi/master/immagini/editor.PNG)
+*Interfaccia dell’editor di ShareLaTeX*
 
 ## Database
 
@@ -83,7 +79,7 @@ forza.
 
 ### MongoDB
 
-MongoDB  è un DBMS non relazionale, anche detto NoSQL. È un progetto
+[MongoDB](https://www.mongodb.com/) è un DBMS non relazionale, anche detto NoSQL. È un progetto
 open source con licenza GNU AGPL v3.0. Anziché essere basato su tabelle
 e dipendenze fra queste, MongoDB utilizza il modello a documenti. Questi
 consentono di strutturare i dati in maniera efficiente da processare per
@@ -106,7 +102,7 @@ ShareLaTeX utilizza MongoDB come database principale.
 
 ### Redis
 
-Redis  è un DBMS non relazionale, anche detto NoSQL. È un progetto open
+[Redis](https://redis.io/) è un DBMS non relazionale, anche detto NoSQL. È un progetto open
 source con licenza BSD 3-Clause. Redis è un archivio di strutture dati,
 utilizzato sia come database che come meccanismo di caching. Infatti il
 punto di forza di Redis è la velocità, perché funziona completamente in
@@ -131,16 +127,16 @@ per progetto e per la presenza delle funzionalità aggiuntive di
 sincronizzazione con Dropbox e GitHub.
 
 Gli sviluppatori hanno fornito una guida per l’installazione e
-configurazione dei ShareLaTeX . Tale guida è stata usata come
+configurazione dei [ShareLaTeX](https://github.com/sharelatex/sharelatex/wiki). Tale guida è stata usata come
 riferimento principale per lo svolgimento di questo progetto. Gli
 sviluppatori hanno inoltre fornito un’immagine aggiornata e funzionante
-del sistema per la piattaforma Docker .
+del sistema per la piattaforma [Docker](https://hub.docker.com/r/sharelatex/sharelatex/).
 
 ## Overleaf v2
 
 Il 20 luglio 2017 ShareLaTeX annuncia la fusione con Overleaf, un altro
 software per l’editing collaborativo di progetti LaTeX. Dall’unione
-nasce Overleaf v2 . Dal 4 settembre 2018 ShareLaTeX non è più
+nasce [Overleaf v2](https://v2.overleaf.com/). Dal 4 settembre 2018 ShareLaTeX non è più
 disponibile e tutti gli account creati sono stati esportati sulla nuova
 piattaforma. Il team ha comunque dichiarato che ShareLaTeX continuerà a
 crescere e ad essere open source.
@@ -151,12 +147,8 @@ scrivere utilizzando la nuova funzionalità chiamata ‘Rich text’, che
 consente di visualizzare nella finestra di scrittura un’interfaccia più
 user-friendly, adatta a chi non è esperto di LaTeX e dei suoi comandi.
 
-![Homepage di Overleaf
-v2](immagini/overleaf_homepage.PNG)
+![Homepage di Overleaf v2](https://raw.githubusercontent.com/cristian-mercadante/sharelatex-tesi/master/immagini/overleaf_homepage.PNG)
+*Homepage di Overleaf v2*
 
-<span id="fig:overleaf_homepage" label="fig:overleaf_homepage">\[fig:overleaf\_homepage\]</span>
-
-![Interfaccia dell’editor di Overleaf
-v2](immagini/overleaf_editor.PNG)
-
-<span id="fig:overleaf_editor" label="fig:overleaf_editor">\[fig:overleaf\_editor\]</span>
+![Interfaccia dell’editor di Overleaf v2](https://raw.githubusercontent.com/cristian-mercadante/sharelatex-tesi/master/immagini/overleaf_editor.PNG)
+*Interfaccia dell’editor di Overleaf v2*
