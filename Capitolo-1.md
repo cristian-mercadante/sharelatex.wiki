@@ -40,9 +40,8 @@ aggiornamento dei suoi componenti.
 
 Al fine dell’installazione, gli sviluppatori di ShareLaTeX hanno fornito
 un’immagine funzionante e aggiornata del sistema sulla piattaforma
-Docker. È disponibile la guida ufficiale d’installazione , che presenta
-sia una ‘Quick Start Guide’ , sia paragrafi dettagliati sulle varie fasi
-d’installazione.
+Docker. È disponibile la [guida ufficiale d’installazione](https://github.com/sharelatex/sharelatex/wiki), che presenta
+sia una [‘Quick Start Guide’](https://github.com/sharelatex/sharelatex/wiki/Quick-Start-Guide), sia paragrafi dettagliati sulle varie fasi d’installazione.
 
 ## Contenuti
 
