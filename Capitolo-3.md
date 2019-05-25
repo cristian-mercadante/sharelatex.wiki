@@ -1,6 +1,6 @@
 # Docker
 
-Docker  è una piattaforma per sviluppare, spedire e avviare applicazioni
+[Docker](https://www.docker.com/) è una piattaforma per sviluppare, spedire e avviare applicazioni
 usando la tecnologia dei container. Il progresso dell’industria
 tecnologica procede ad un ritmo elevatissimo e sempre più aziende hanno
 bisogno di strumenti affidabili e facilmente scalabili a seconda delle
@@ -30,7 +30,7 @@ versioni:
 
 ## Architettura, componenti e funzionamento
 
-Docker  utilizza funzionalità di virtualizzazione del kernel Linux per
+[Docker](https://docs.docker.com/) utilizza funzionalità di virtualizzazione del kernel Linux per
 avviare servizi e applicazioni in un ambiente isolato, protetto e
 sicuro. In seguito si descriveranno i componenti base di Docker e come
 interagiscono fra loro.
@@ -43,7 +43,7 @@ container e possono includere anche altre immagini. Ad esempio, è
 possibile indicare che sull’immagine "Ubuntu" sia installato il web
 server Apache ed altre applicazioni con le relative impostazioni. È
 possibile creare le proprie immagini, ma anche utilizzarne altre
-disponibili su . Per creare un immagine è necessario creare un
+disponibili su [Docker Hub](#Docker-Hub). Per creare un immagine è necessario creare un
 *Dockerfile* che indichi gli step per la creazione e l’avvio
 dell’immagine. Ogni step costituisce un layer dell’immagine: la
 ricreazione dell’immagine a fronte di modifiche comporterà la sola
@@ -96,17 +96,11 @@ collegarsi a per scaricare l’immagine di Redis, mentre `docker run`
 richiede che l’immagine di Ubuntu, già disponibile localmente, sia
 avviata.
 
-![Struttura del Docker
-Engine](immagini/engine-components-flow.png)
+![Struttura del Docker Engine](https://raw.githubusercontent.com/cristian-mercadante/sharelatex-tesi/master/immagini/engine-components-flow.png)
+*Struttura del Docker Engine*
 
-<span id="fig:docker_engine_a" label="fig:docker_engine_a">\[fig:docker\_engine\_a\]</span>
-
-![Esempio funzionamento Docker
-Engine](immagini/architecture.png)
-
-<span id="fig:docker_engine_b" label="fig:docker_engine_b">\[fig:docker\_engine\_b\]</span>
-
-<span id="fig:docker_engine" label="fig:docker_engine">\[fig:docker\_engine\]</span>
+![Esempio funzionamento Docker Engine](https://raw.githubusercontent.com/cristian-mercadante/sharelatex-tesi/master/immagini/architecture.png)
+*Esempio funzionamento Docker Engine*
 
 ### Docker Hub
 
@@ -140,9 +134,27 @@ ma solo di eseguire il comando `docker-compose up`.
 Segue un estratto di `docker-compose.yml` utilizzato per il progetto:
 
 ``` yaml
+version : '2'
+services :
+    sharelatex :
+        restart : always
+        image : sharelatex / sharelatex
+        container_name : sharelatex
+        depends_on :
+            - mongo
+            - redis
+        privileged : true
+        ports :
+            - 80:80
+        links :
+            - mongo
+            - redis
+        volumes :
+            - ~/ sharelatex_data :/ var /lib / sharelatex
 ```
+*Esempio di docker-compose.yml*
 
-Nell’esempio () è indicata la versione del formato del file, seguita dai
+Nell’esempio è indicata la versione del formato del file, seguita dai
 servizi da gestire. Con il parametro `restart: always` si impone che, in
 caso di errore del container ShareLaTeX, questo venga riavviato. A
 seguire si specifica il nome dell’immagine di riferimento, il nome del
@@ -234,5 +246,5 @@ installati e gestiti facilmente (si pensi a Docker Compose). Dunque la
 tecnologia dei container è maggiormente portabile rispetto a quella
 delle macchine virtuali.
 
-![Stratificazione di un sistema a container e di un sistema con
-VMs<span label="fig:container-vs-VM"></span>](immagini/docker-containerized-and-vm-transparent-bg.png)
+![Stratificazione di un sistema a container e di un sistema con VMs](https://raw.githubusercontent.com/cristian-mercadante/sharelatex-tesi/master/immagini/docker-containerized-and-vm-transparent-bg.png)
+*Stratificazione di un sistema a container e di un sistema con VMs*
