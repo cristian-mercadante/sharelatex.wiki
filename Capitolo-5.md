@@ -12,16 +12,11 @@ successivi.
 
 ### Registrazione dell’amministratore
 
-![Launchpad](immagini/launchpad_1.png)
+![Launchpad](https://github.com/cristian-mercadante/sharelatex-tesi/blob/master/immagini/launchpad_1.png?raw=true)
+*Launchpad*
 
-<span id="fig:sharelatex_launchpad_1" label="fig:sharelatex_launchpad_1">\[fig:sharelatex\_launchpad\_1\]</span>
-
-![Schermata di
-controllo](immagini/launchpad_2.png)
-
-<span id="fig:sharelatex_launchpad_2" label="fig:sharelatex_launchpad_2">\[fig:sharelatex\_launchpad\_2\]</span>
-
-<span id="fig:sharelatex_launchpad" label="fig:sharelatex_launchpad">\[fig:sharelatex\_launchpad\]</span>
+![Schermata di controllo](https://github.com/cristian-mercadante/sharelatex-tesi/blob/master/immagini/launchpad_2.png?raw=true)
+*Schermata di controllo*
 
 Per registrare l’amministratore del sistema, visitare la pagina
 all’indirizzo  
@@ -29,7 +24,7 @@ all’indirizzo
 e-mail e password dell’amministratore, verrà richiesto il primo login.
 Inserite le credenziali dell’amministratore, verrà mostrato il
 launchpad, il quale mostra lo stato dell’editor e delle websocket e dal
-quale è possibile inviare un’email di test a un indirizzo a scelta\[1\].
+quale è possibile inviare un’email di test a un indirizzo a scelta(Per usufruire di questa funzionalità è necessario configurare il servizio mail con [SMTP](#SMTP)).
 
 ### Gestione utenti
 
