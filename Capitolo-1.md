@@ -27,7 +27,7 @@ un’istanza locale di ShareLaTeX all’interno dell’ateneo. Si è poi
 deciso, per permettere agli utenti di utilizzare il servizio anche al di
 fuori della rete universitaria, di rendere accessibile il sito anche
 all’esterno dell’ateneo all’indirizzo
-[sharelatex.ing.unimore.it](sharelatex.ing.unimore.it).
+[sharelatex.ing.unimore.it](https://sharelatex.ing.unimore.it).
 
 ## Obiettivi
 
