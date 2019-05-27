@@ -1,1 +1,3 @@
-dd
+In questa wiki è disponibile:
+- [_Tesi di laurea triennale (Cristian Mercadante, 23 ottobre 2018, Ing. Informatica, UniMORE)_](https://github.com/cristian-mercadante/sharelatex/wiki/Tesi-Sommario): affronta in modo dettagliato le fasi di installazione, configurazione e manutenzione di un server ShareLaTeX.
+- [_Guida_](https://github.com/cristian-mercadante/sharelatex/wiki/Introduzione): base su cui è stata scritta la tesi.
