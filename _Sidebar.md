@@ -1,4 +1,8 @@
 # Indice
+[**Home**](https://github.com/cristian-mercadante/sharelatex/wiki/Home)
+
+***
+
 [**Tesi**](https://github.com/cristian-mercadante/sharelatex/wiki/Tesi-Sommario)
 1. [Introduzione](https://github.com/cristian-mercadante/sharelatex/wiki/Capitolo-1)
 2. [ShareLaTeX](https://github.com/cristian-mercadante/sharelatex/wiki/Capitolo-2)
@@ -11,7 +15,7 @@
 
 ***
 
-[**Homepage**](https://github.com/cristian-mercadante/sharelatex/wiki/Home)
+[**Introduzione**](https://github.com/cristian-mercadante/sharelatex/wiki/Introduzione)
 * [Docker](https://github.com/cristian-mercadante/sharelatex/wiki/Docker)
 * [Docker Compose](https://github.com/cristian-mercadante/sharelatex/wiki/Docker-Compose)
 * [ShareLaTeX](https://github.com/cristian-mercadante/sharelatex/wiki/ShareLaTeX)
@@ -20,5 +24,4 @@
 * [Backup e ripristino](https://github.com/cristian-mercadante/sharelatex/wiki/Backup-e-ripristino)
 * [Aggiornamento](https://github.com/cristian-mercadante/sharelatex/wiki/Aggiornamento)
 
-***
 [Appunti](https://github.com/cristian-mercadante/sharelatex/wiki/Appunti)
