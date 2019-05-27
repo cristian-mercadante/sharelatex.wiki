@@ -7,7 +7,7 @@ precedenti capitoli.
 
 ## Funzionalità aggiuntive
 
-L’installazione effettuata rispecchia le necessità espresse nell’.
+L’installazione effettuata rispecchia le [necessità](https://github.com/cristian-mercadante/sharelatex/wiki/Capitolo-1#motivazioni) espresse nel capitolo introduttivo.
 Alcune funzionalità aggiuntive sono rese disponibili dagli sviluppatori,
 ma non è stata ritenuta necessaria la loro installazione nel sistema in
 questione. Sono le seguenti.
@@ -18,7 +18,7 @@ questione. Sono le seguenti.
 
   - Restrizioni sulle password utente.
 
-Queste ed altre informazioni sono disponibili sulla guida ufficiale .
+Queste ed altre informazioni sono disponibili sulla [guida ufficiale](https://github.com/sharelatex/sharelatex/wiki).
 
 ## Requisiti hardware
 
