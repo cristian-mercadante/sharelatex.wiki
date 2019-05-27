@@ -1,35 +1,35 @@
 # Sitografia
 
-_ShareLaTeX GitHub wiki_. URL: https://github.com/sharelatex/sharelatex/wiki.
+[1] _ShareLaTeX GitHub wiki_. URL: https://github.com/sharelatex/sharelatex/wiki.
 
-_ShareLaTeX GitHub \Quick Start Guide"_. URL: https://github.com/sharelatex/sharelatex/wiki/Quick-Start-Guide.
+[2] _ShareLaTeX GitHub \Quick Start Guide"_. URL: https://github.com/sharelatex/sharelatex/wiki/Quick-Start-Guide.
 
-_MongoDB website_. URL: https://www.mongodb.com.
+[3] _MongoDB website_. URL: https://www.mongodb.com.
 
-_Redis website_. URL: https://redis.io.
+[4] _Redis website_. URL: https://redis.io.
 
-_ShareLaTeX GitHub repository_. URL: https://github.com/sharelatex.
+[5] _ShareLaTeX GitHub repository_. URL: https://github.com/sharelatex.
 
-_ShareLaTeX Docker Hub repository_. URL: https://hub.docker.com/r/sharelatex/sharelatex/.
+[6] _ShareLaTeX Docker Hub repository_. URL: https://hub.docker.com/r/sharelatex/sharelatex/.
 
-_Overleaf v2 website_. URL: https://v2.overleaf.com.
+[7] _Overleaf v2 website_. URL: https://v2.overleaf.com.
 
-_Docker website_. URL: https://www.docker.com.
+[8] _Docker website_. URL: https://www.docker.com.
 
-_Documentazione Docker_. URL: https://docs.docker.com.
+[9] _Documentazione Docker_. URL: https://docs.docker.com.
 
-_Guida d'installazione Docker CE_. URL: https://docs.docker.com/install/linux/docker-ce/ubuntu.
+[10] _Guida d'installazione Docker CE_. URL: https://docs.docker.com/install/linux/docker-ce/ubuntu.
 
-_Elenco delle versioni di Docker Compose_. URL: https://github.com/docker/compose/releases.
+[11] _Elenco delle versioni di Docker Compose_. URL: https://github.com/docker/compose/releases.
 
-_TeX Live website_. URL: https://www.tug.org/texlive.
+[12] _TeX Live website_. URL: https://www.tug.org/texlive.
 
-_Guida d'aggiornamento TeX Live_. URL: https://www.tug.org/texlive/upgrade.html.
+[13] _Guida d'aggiornamento TeX Live_. URL: https://www.tug.org/texlive/upgrade.html.
 
-_NGINX website_. URL: https://www.nginx.com.
+[14] _NGINX website_. URL: https://www.nginx.com.
 
-_NGINX-proxy Docker Hub repository_. URL: https://hub.docker.com/r/jwilder/nginx-proxy.
+[15] _NGINX-proxy Docker Hub repository_. URL: https://hub.docker.com/r/jwilder/nginx-proxy.
 
-_Guida backup e ripristino di MongoDB_. URL: https://docs.mongodb.com/manual/tutorial/backup-and-restore-tools.
+[16] _Guida backup e ripristino di MongoDB_. URL: https://docs.mongodb.com/manual/tutorial/backup-and-restore-tools.
 
-Jason Wilder. _Automated Nginx Reverse Proxy for Docker_. URL: http://jasonwilder.com/blog/2014/03/25/automated-nginx-reverse-proxy-for-docker.
+[17] Jason Wilder. _Automated Nginx Reverse Proxy for Docker_. URL: http://jasonwilder.com/blog/2014/03/25/automated-nginx-reverse-proxy-for-docker.
