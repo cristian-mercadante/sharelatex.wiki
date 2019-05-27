@@ -10,12 +10,12 @@ ripristino.
 
 ## Backup e ripristino
 
-Il di `docker-compose.yml` mostrato nel capitolo possiede già
+Il template di `docker-compose.yml` mostrato nel capitolo ["Installazione"](https://github.com/cristian-mercadante/sharelatex/wiki/Capitolo-4#configurazione) possiede già
 impostazioni riguardanti la persistenza dei dati dei tre container
 installati. Saranno aggiunte altre impostazioni per rendere più sicura
 la procedura di aggiornamento del sistema in futuro.
 
-## ShareLaTeX
+### ShareLaTeX
 
 I dati relativi a ShareLaTeX sono salvati all’interno del container in
 `/var/lib/sharelatex` e il template di `docker-compose.yml` crea di
@@ -24,12 +24,13 @@ default un volume per la persistenza dei dati:
     volumes:
         - ~/sharelatex_data:/var/lib/sharelatex
 
-## MongoDB
+### MongoDB
 
 MongoDB possiede due tool chiamati `mongodump` e `mongorestore` che
 saranno utilizzati per esportare ed importare il database in un formato
 sicuro per il backup. Per ulteriori informazioni visitare la
-documentazione ufficiale di MongoDB . Innanzitutto eseguire `mongodump`:
+[documentazione ufficiale di MongoDB](https://docs.mongodb.com/manual/tutorial/backup-and-restore-tools).
+Innanzitutto eseguire `mongodump`:
 
     sudo docker exec mongo mongodump
 
@@ -49,7 +50,7 @@ ripristinare lo stato di MongoDB:
 
     sudo docker exec mongo mongorestore /dump
 
-## Redis
+### Redis
 
 Redis è utilizzato come meccanismo di caching, per cui contiene dati a
 breve termine, ma può essere comunque importante eseguire un backup dei
@@ -60,7 +61,7 @@ la persistenza dei dati. Questo conterrà un unico file nominato
     volumes:
         - ~/redis_data:/data
 
-## Ridondanza della memoria del sistema
+### Ridondanza della memoria del sistema
 
 Il server su cui è stata installata la macchina `sharelatex` possiede
 storage con RAID 5. Guasti sulla macchina virtuale non comprometteranno
@@ -69,22 +70,21 @@ ridondanza introdotta permette il ripristino della macchina in caso di
 failure. Inoltre, di tutte le macchine virtuali attive sul server viene
 eseguito un backup giornaliero con periodo di rotazione di 5 giorni.
 
-# Aggiornamento
+## Aggiornamento
 
 Una volta eseguiti i passi per gestire l’operazione di backup e
 ripristino, è necessario definire gli step per eseguire l’upgrade (o
 downgrade) dei container in modo sicuro, senza perdita di dati.
 
-## Logout degli utenti
+### Logout degli utenti
 
 È opportuno impedire agli utenti di utilizzare l’applicazione durante la
 fase di aggiornamento. Per far ciò l’amministratore deve fare login e
 accedere al pannello di gestione del sito presso
 `sharelatex.ing.unimore.it/admin`.
 
-![Pannello di controllo dell’amministratore](immagini/close_editor.PNG)
-
-<span id="fig:close_editor" label="fig:close_editor">\[fig:close\_editor\]</span>
+![Pannello di controllo dell’amministratore](https://raw.githubusercontent.com/cristian-mercadante/sharelatex-tesi/master/immagini/close_editor.PNG)
+*Pannello di controllo dell’amministratore*
 
 1.  Accedere alla scheda ‘Close Editor’.
 
@@ -96,7 +96,7 @@ accedere al pannello di gestione del sito presso
 
 L’unico modo per riavviare l’editor consiste nel riavvio dei container.
 
-## Esecuzione di mongodump
+### Esecuzione di mongodump
 
 Per eseguire il backup dei dati di MongoDB bisogna eseguire:
 
@@ -108,7 +108,7 @@ Non sarà necessario conservare la directory `mongo_data` in quanto
 un volume in `~/mongodump_data`, tale percorso sarà accessibile
 dall’esterno del container e persistente.
 
-## Sospensione e rimozione dei container
+### Sospensione e rimozione dei container
 
 Si può scegliere se agire su tutti e tre i container o solo sul
 container da aggiornare, ad esempio:
@@ -116,7 +116,7 @@ container da aggiornare, ad esempio:
     sudo docker stop sharelatex mongo redis
     sudo docker rm sharelatex mongo redis
 
-## Rimozione dei dati precedenti
+### Rimozione dei dati precedenti
 
 Eliminare la directory sull’host `mongo_data`:
 
@@ -132,7 +132,7 @@ aggiungere agli step precedenti l’eliminazione della diretory sull’host
 
     sudo rm -r ~/redis_data
 
-## Riavvio del sistema
+### Riavvio del sistema
 
 Il template di `docker-compose.yml` imposta come immagine di default per
 ogni container quella con tag `latest`. È possibile anche selezionare
@@ -151,14 +151,14 @@ Quindi riavviare i container:
 
     sudo docker-compose up -d
 
-## Ripristino con mongorestore
+### Ripristino con mongorestore
 
 Si presenterà una nuova installazione dell’applicazione. Per
 ripristinare i dati precedenti occorre eseguire `mongorestore`:
 
     sudo docker exec mongo mongorestore /dump
 
-# Agevolazione degli aggiornamenti: update.sh
+## Agevolazione degli aggiornamenti: update.sh
 
 Per agevolare il processo di aggiornamento dei container è stato
 prodotto lo script  
@@ -201,4 +201,89 @@ aggiornamento.
 Segue lo script `update.sh`.
 
 ``` bash
+#!/bin/bash
+
+# Controllo numero dei parametri = 1
+case $# in
+1)	;;
+*)	echo Numero di parametri invalido
+	echo Utilizzo: update.sh directory
+	exit 1
+	;;	
+esac
+
+# Assegnamenti
+D=$1
+TEX=0
+
+# Controllo $D directory traversabile
+if test ! -d $D -o ! -x $D; then
+	echo Errore: $D non e\' una directory traversabile
+	exit 2
+fi
+
+echo ESECUZIONE DI MONGODUMP...
+sudo docker exec mongo mongodump
+
+echo
+echo -----------------------
+echo STOP DEI DOCKER CONTAINER
+sudo docker stop sharelatex mongo redis
+
+echo
+echo -----------------------
+echo RIMOZIONE DEI DOCKER CONTAINER
+sudo docker rm sharelatex mongo redis
+
+echo
+echo -----------------------
+echo BACKUP DEI DATI
+~/copyData.sh
+
+echo
+echo -----------------------
+echo RIMOZIONE DEI DATI
+sudo rm -r ~/redis_data
+sudo rm -r ~/mongo_data
+
+echo
+echo -----------------------
+echo ESECUZIONE DI DOCKER-COMPOSE
+cd $D
+sudo docker-compose up -d
+# Se il comando fallisce, allora interrompi
+if test $? -ne 0; then
+	exit 1
+fi
+
+echo
+echo -----------------------
+echo RIPRISTINO DEI DATI
+sudo docker exec mongo mongorestore /dump
+
+echo
+echo -----------------------
+echo VISUALIZZAZIONE DEI CONTAINER ATTIVI
+sudo docker ps
+
+# Installazione tex live
+
+echo
+echo -----------------------
+echo Procedere con l\'installazione completa di TeX Live?
+echo L\'operazione richiede molto tempo.
+while true; do
+	read -p "(S/N): " TEX
+	case $TEX in
+	[Ss]*)	echo INSTALLAZIONE COMPLETA DI TEX LIVE
+		sudo docker exec sharelatex tlmgr install scheme-full
+		break
+		;;
+	[Nn]*)	echo Installazione completa annullata
+		exit 3
+		;;
+	*)	echo "Input non valido (S/N)"
+		;;
+	esac
+done
 ```
